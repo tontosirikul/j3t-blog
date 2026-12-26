@@ -1,6 +1,6 @@
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
-  "name": "wachitorico-me",
+  "name": "j3t-blog",
   "main": "src/index.js",
   "compatibility_date": "2026-12-17",
   "workers_dev": true,
