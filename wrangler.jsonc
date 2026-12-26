@@ -1,6 +1,6 @@
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
-  "name": "j3t-blog",
+  "name": "wachitorico-me",
   "main": "src/index.js",
   "compatibility_date": "2026-12-17",
   "workers_dev": true,
@@ -12,5 +12,7 @@
     // Blog pages are served as static files. Only /app/* runs src/index.js.
     "run_worker_first": ["/app/*"]
   },
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  // Required for branch and pull request builds. It can stay empty.
+  "previews": {}
 }
